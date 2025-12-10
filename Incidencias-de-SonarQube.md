@@ -77,3 +77,7 @@ Se detectó un patrón de "código en flecha" (anidamiento profundo) que dificul
 | **Seguridad de Nulos** | Riesgo de NPE | **Safe Unboxing** |
 | **Seguridad de Tipos** | Débil (`<?>`) | **Fuerte (Invariante)** |
 | **Mantenibilidad** | Alta Deuda | **Alta (Modular)** |
+
+## Captura de resolución de Inicidencias
+
+![Captura de pantalla 2025-12-10 100111.png](https://github.com/Adriken160/proyecto-gps-25-26-ga01-adrian/blob/Capturas-Wiki/Captura%20de%20pantalla%202025-12-10%20100111.png)
